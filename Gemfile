@@ -11,6 +11,7 @@ gem 'danger-pr-comment', require: false
 gem 'rake'
 gem 'rspec'
 gem 'rubocop'
+gem 'rubocop-github-actions', '~> 0.1', require: false
 gem 'rubocop-md', require: false
 gem 'rubocop-prose', require: false
 gem 'rubocop-rake', require: false

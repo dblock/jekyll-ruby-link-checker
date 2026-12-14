@@ -19,6 +19,7 @@ AllCops:
     - 'spec/fixtures/site/vendor/**/*'
 
 plugins:
+  - rubocop-github-actions
   - rubocop-md
   - rubocop-prose
   - rubocop-rake
@@ -81,3 +82,15 @@ Spellcheck/Spelling:
     - LICENSE.txt
   Ruby:
     Strings: false
+
+# The reusable workflows leave permissions to the caller on purpose, as the comments in them say.
+GitHubActions/ExplicitPermissions:
+  Exclude:
+    - '.github/workflows/check-links.yml'
+    - '.github/workflows/publish-report.yml'
+
+GitHubActions/NameCapitalization:
+  Enabled: true
+
+GitHubActions/MatrixEntry:
+  Enabled: true

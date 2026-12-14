@@ -8,6 +8,7 @@ dblock
 Dependabot
 gemspec
 Gemfile
+github
 html
 Jekyll
 JSON

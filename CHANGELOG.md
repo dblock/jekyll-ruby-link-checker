@@ -2,6 +2,7 @@
 
 ## 0.2.1 (Next)
 
+- [#53](https://github.com/dblock/jekyll-ruby-link-checker/pull/53): Fix the integration site on Ruby 4.0 by adding `bigdecimal`, which is no longer a default gem - [@dblock](https://github.com/dblock).
 - Your contribution here.
 
 ## 0.2.0 (2026/11/23)

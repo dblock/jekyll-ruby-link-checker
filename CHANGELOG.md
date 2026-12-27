@@ -5,6 +5,9 @@
 - [#53](https://github.com/dblock/jekyll-ruby-link-checker/pull/53): Fix the integration site on Ruby 4.0 by adding `bigdecimal`, which is no longer a default gem - [@dblock](https://github.com/dblock).
 - [#50](https://github.com/dblock/jekyll-ruby-link-checker/pull/50): Add concurrency groups to the repository workflows - [@dblock](https://github.com/dblock).
 - [#51](https://github.com/dblock/jekyll-ruby-link-checker/pull/51): Lint the workflows with rubocop-github-actions - [@dblock](https://github.com/dblock).
+- [#57](https://github.com/dblock/jekyll-ruby-link-checker/pull/57): Pin ruby-gem-release to the version of the release workflow, and have Dependabot update both in one pull request - [@dblock](https://github.com/dblock).
+- [#57](https://github.com/dblock/jekyll-ruby-link-checker/pull/57): Update danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+- [#57](https://github.com/dblock/jekyll-ruby-link-checker/pull/57): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 - Your contribution here.
 
 ## 0.2.0 (2026/11/23)

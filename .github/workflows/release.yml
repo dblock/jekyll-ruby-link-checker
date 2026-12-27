@@ -12,11 +12,12 @@ on:
         type: string
         required: false
       dry-run:
-        description: Only check prerequisites, without editing, pushing, or publishing anything.
+        description: Prepare, test, and build the release without publishing it.
         type: boolean
         default: false
 
 permissions:
+  actions: read
   contents: write
   id-token: write
 
@@ -26,7 +27,7 @@ concurrency:
 
 jobs:
   release:
-    uses: dblock/ruby-gem-release/.github/workflows/release.yml@59b9de0896240d2ad97ef3b5ff17c20b2f1571ae # v0.10.0
+    uses: dblock/ruby-gem-release/.github/workflows/release.yml@b5352ba558b8d509cc5ab3146a6ecd68da4b9a31 # v0.12.0
     with:
       ruby-version: '4.0'
       version: ${{ inputs.version }}

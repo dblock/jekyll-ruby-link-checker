@@ -2,6 +2,8 @@
 
 Releases run in GitHub Actions with [ruby-gem-release](https://github.com/dblock/ruby-gem-release), from the manually dispatched [Release](.github/workflows/release.yml) workflow. It runs the tests, publishes the gem to RubyGems with Trusted Publishing, pushes a release commit and tag, creates a GitHub Release with the changelog section as its notes, and pushes the next development version. No RubyGems API key is stored. The local Bundler `rake release` tasks are disabled.
 
+The `ruby-gem-release` gem in the [Gemfile](Gemfile) and the reusable workflow in `release.yml` must be on the same version, so the gem is pinned exactly, and Dependabot updates them together in one pull request.
+
 Publishing, tags, Trusted Publishing setup, and changes to branch protection require explicit authorization from the maintainer; this document does not grant it.
 
 ## One-Time Setup
@@ -12,7 +14,7 @@ Publishing, tags, Trusted Publishing setup, and changes to branch protection req
 
 ## Making a Release
 
-Make sure `CHANGELOG.md` has notes under `## <version> (Next)`, and that CI passes on `master`. Then check the prerequisites without changing anything:
+Make sure `CHANGELOG.md` has notes under `## <version> (Next)`, and that CI passes on `master`. Then start a dry run, which checks the prerequisites, then prepares, tests and builds the release, without pushing or publishing anything:
 
 ```sh
 gh workflow run release.yml --repo dblock/jekyll-ruby-link-checker -f dry-run=true

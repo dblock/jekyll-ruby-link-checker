@@ -18,6 +18,6 @@ gem 'rubocop-rake', require: false
 gem 'rubocop-rspec', require: false
 gem 'rubocop-spellcheck', require: false
 gem 'rubocop-yaml', require: false
-gem 'ruby-gem-release', '~> 0.9', require: false
+gem 'ruby-gem-release', '0.12.0', require: false
 gem 'simplecov', require: false
 gem 'simplecov-lcov', require: false
